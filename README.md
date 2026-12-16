@@ -171,6 +171,12 @@ The ROM is 256 KiB, MBC3 with 32 KiB of save RAM. With a real-time clock on the 
 
 <img src="verification/calendar.gif" width="320" alt="Settings, Local calendar. The year, month and day are stepped with the D-pad and saved with A.">
 
+## License
+
+The [MIT License](LICENSE) covers all original work in Inkspring, including the source and compiled code, tools, artwork, music, puzzles, text, screenshots and documentation.
+
+The SCOWL dictionary, quoted commentary and other third-party materials retain their own terms.
+
 ## Credits
 
 Words come from SCOWL 2020.12.07. [Credits and permission notices](lexicon/SCOWL-Copyright.txt)
